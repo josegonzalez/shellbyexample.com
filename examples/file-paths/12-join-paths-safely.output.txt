@@ -1,2 +1,5 @@
-Joined: /home/user/documents
-Joined: /home/user/documents
+=== Various input combinations ===
+normal:    /home/user/documents
+trailing:  /home/user/documents
+leading:   /home/user/documents
+both:      /home/user/documents

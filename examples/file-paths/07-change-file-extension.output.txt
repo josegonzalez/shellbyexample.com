@@ -1,0 +1,8 @@
+=== Simple extension changes ===
+file.txt  -> file.md
+photo.jpg -> photo.png
+data.csv  -> data.json
+
+=== Double extensions ===
+archive.tar.gz -> archive.tar.bz2
+archive.tar.gz -> archive.zip

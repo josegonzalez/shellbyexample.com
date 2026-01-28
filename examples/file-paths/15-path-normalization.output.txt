@@ -1,0 +1,7 @@
+=== Normalize paths ===
+/tmp/.      -> /tmp
+/tmp/./     -> /tmp
+
+Working dir before: /tmp
+Normalized /tmp/.: /tmp
+Working dir after:  /tmp

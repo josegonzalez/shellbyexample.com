@@ -1,0 +1,8 @@
+=== Quoted (correct) ===
+Directory: /home/user/my documents
+Filename:  my file.txt
+
+=== Stored in variables ===
+Dir:  /home/user/my documents
+File: my file.txt
+Reassembled: /home/user/my documents/my file.txt

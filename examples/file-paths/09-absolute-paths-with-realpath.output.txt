@@ -1,0 +1,5 @@
+=== Current directory as absolute path ===
+realpath .: /tmp
+
+=== Portable absolute path ===
+/tmp -> /tmp

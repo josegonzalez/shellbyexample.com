@@ -1,0 +1,9 @@
+=== Common prefixes ===
+/home/user/docs + /home/user/pics:
+  /home/user/
+
+/var/log/app + /var/log/system:
+  /var/log/
+
+/tmp/a + /home/b:
+  /

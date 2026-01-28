@@ -1,0 +1,6 @@
+Canonical /usr/bin: /usr/bin
+
+=== Why this matters ===
+Two paths might be the same file:
+  /usr/bin
+  -> /usr/bin

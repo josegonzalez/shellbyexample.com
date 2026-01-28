@@ -1,2 +1,6 @@
-Path: /home/user/documents/report.txt
+Full path: /home/user/documents/report.txt
 Directory: /home/user/documents
+
+Parent: /home/user/documents
+Grandparent: /home/user
+Great-grandparent: /home

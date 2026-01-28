@@ -1,0 +1,10 @@
+Original: /path/to/document.tar.gz
+
+Directory (dirname):    /path/to
+Filename (basename):    document.tar.gz
+Extension:              gz
+Without last extension: /path/to/document.tar
+
+=== Combined ===
+Base without ext: document.tar
+Dir + new ext: /path/to/document.tar.md

@@ -1,3 +1,0 @@
-Path with spaces:
-  Dir: /home/user/my documents
-  Name: my file.txt
