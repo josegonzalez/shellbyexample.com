@@ -1,0 +1,16 @@
+=== Stdout to file, stderr to screen ===
+/tmp:
+out.txt
+
+=== Captured stderr ===
+ls: cannot access '/nonexistent': No such file or directory
+
+=== Both streams combined ===
+out.txt
+
+=== Separate files ===
+stdout: /tmp:
+stderr: ls: cannot access '/nonexistent': No such file or directory
+
+=== Discard output ===
+/tmp exists (output discarded)

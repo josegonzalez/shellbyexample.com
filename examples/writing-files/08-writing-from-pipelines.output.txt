@@ -1,0 +1,14 @@
+=== Filtered config ===
+host=localhost
+port=5432
+timeout=30
+
+=== Sorted unique ===
+apple
+banana
+cherry
+
+=== Adjusted values ===
+alice 110
+bob 220
+carol 165

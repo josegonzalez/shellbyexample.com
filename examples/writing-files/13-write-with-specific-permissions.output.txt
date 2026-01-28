@@ -1,0 +1,8 @@
+=== Default permissions ===
+-rw-r--r--
+
+=== Restrictive permissions ===
+-rw-------
+
+=== Parent umask unchanged ===
+-rw-r--r--

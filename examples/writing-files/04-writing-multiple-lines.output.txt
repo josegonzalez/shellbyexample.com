@@ -1,0 +1,12 @@
+=== Quoted delimiter (literal) ===
+$HOME is not expanded here
+$(date) is not run either
+Just plain text
+
+=== Unquoted delimiter (expanded) ===
+Hello, alice
+Your home is /root
+
+=== Via tee ===
+Written via tee
+with a here-document
