@@ -269,6 +269,9 @@ func TestRun(t *testing.T) {
 	if !strings.Contains(string(cssContent), "Chroma syntax highlighting") {
 		t.Error("site.css should contain Chroma syntax highlighting comment")
 	}
+	if !strings.Contains(string(cssContent), "Chroma syntax highlighting (dark) */\n@media (prefers-color-scheme: dark) {") {
+		t.Error("site.css should contain dark Chroma syntax highlighting in a prefers-color-scheme media query")
+	}
 }
 
 func TestRun_Errors(t *testing.T) {

@@ -60,11 +60,13 @@ type Config struct {
 var (
 	chromaFormatter *html.Formatter
 	chromaStyle     *chroma.Style
+	chromaDarkStyle *chroma.Style
 )
 
 func init() {
 	chromaFormatter = html.New(html.WithClasses(true), html.TabWidth(4))
 	chromaStyle = styles.Get("github")
+	chromaDarkStyle = styles.Get("github-dark")
 }
 
 func main() {
@@ -171,8 +173,15 @@ func run(cfg Config) error {
 	var chromaCSS bytes.Buffer
 	chromaFormatter.WriteCSS(&chromaCSS, chromaStyle)
 
+	// Generate dark Chroma CSS. Each theme is scoped to its own media query
+	// so token colors from one theme never leak into the other.
+	var chromaDarkCSS bytes.Buffer
+	chromaFormatter.WriteCSS(&chromaDarkCSS, chromaDarkStyle)
+
 	// Combine CSS
-	finalCSS := string(cssContent) + "\n/* Chroma syntax highlighting */\n" + chromaCSS.String()
+	finalCSS := string(cssContent) +
+		"\n/* Chroma syntax highlighting */\n@media (prefers-color-scheme: light) {\n" + chromaCSS.String() + "}\n" +
+		"\n/* Chroma syntax highlighting (dark) */\n@media (prefers-color-scheme: dark) {\n" + chromaDarkCSS.String() + "}\n"
 	err = os.WriteFile(filepath.Join(cfg.OutDir, "site.css"), []byte(finalCSS), 0644)
 	if err != nil {
 		return fmt.Errorf("writing site.css: %w", err)

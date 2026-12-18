@@ -1,5 +1,79 @@
 /* Shell by Example - CSS */
 
+/* Theme colors. All text pairs meet WCAG 2.2 AA (4.5:1) and meaningful
+   UI borders and focus indicators meet 3:1 in both themes. */
+:root {
+    color-scheme: light dark;
+
+    --bg: #fff;
+    --text: #333;
+    --text-docs: #444;
+    --text-intro: #555;
+    --text-muted: #6b6b6b;
+    --link: #0066cc;
+    --focus: #0066cc;
+    --border: #eee;
+    --border-light: #f0f0f0;
+    --separator: #e0e0e0;
+
+    --code-bg: #f8f8f8;
+    --inline-code-bg: #f0f0f0;
+    --output-text: #555;
+    --output-border: #ddd;
+
+    --posix-bg: #e8f5e9;
+    --posix-fg: #2e7d32;
+    --bash-bg: #fff3e0;
+    --bash-fg: #a84300;
+    --bash-border: #d35f00;
+    --bash-docs-bg: #fff9f0;
+    --bash-code-bg: #fff7eb;
+    --bash-output-border: #ffcc80;
+
+    --btn-fg: #555;
+    --btn-bg: #fff;
+    --btn-border: #8a8a8a;
+    --btn-hover-bg: #f5f5f5;
+    --btn-hover-border: #6b6b6b;
+    --btn-active-bg: #eee;
+}
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --bg: #1b1b1b;
+        --text: #e0e0e0;
+        --text-docs: #d0d0d0;
+        --text-intro: #c0c0c0;
+        --text-muted: #a0a0a0;
+        --link: #6cb6ff;
+        --focus: #6cb6ff;
+        --border: #333;
+        --border-light: #2a2a2a;
+        --separator: #3a3a3a;
+
+        --code-bg: #252525;
+        --inline-code-bg: #2f2f2f;
+        --output-text: #c8c8c8;
+        --output-border: #444;
+
+        --posix-bg: #1b3a1f;
+        --posix-fg: #81c784;
+        --bash-bg: #3a2a12;
+        --bash-fg: #ffb74d;
+        --bash-border: #ef8a2c;
+        --bash-docs-bg: #241d14;
+        --bash-code-bg: #2b2218;
+        --bash-output-border: #6b4a1f;
+
+        --btn-fg: #ccc;
+        --btn-bg: #2a2a2a;
+        --btn-border: #8a8a8a;
+        --btn-hover-bg: #333;
+        --btn-hover-border: #a0a0a0;
+        --btn-active-bg: #3a3a3a;
+    }
+}
+
 * {
     margin: 0;
     padding: 0;
@@ -10,12 +84,12 @@ body {
     font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
     font-size: 14px;
     line-height: 1.6;
-    color: #333;
-    background: #fff;
+    color: var(--text);
+    background: var(--bg);
 }
 
 a {
-    color: #0066cc;
+    color: var(--link);
     text-decoration: none;
 }
 
@@ -23,16 +97,28 @@ a:hover {
     text-decoration: underline;
 }
 
+/* Links inside prose are underlined so they are not distinguished by color alone */
+td.docs a,
+.intro a {
+    text-decoration: underline;
+}
+
+a:focus-visible,
+button:focus-visible {
+    outline: 2px solid var(--focus);
+    outline-offset: 2px;
+}
+
 h2 {
     font-size: 18px;
     font-weight: 600;
     margin-bottom: 20px;
     padding-bottom: 10px;
-    border-bottom: 1px solid #eee;
+    border-bottom: 1px solid var(--border);
 }
 
 h2 a {
-    color: #333;
+    color: var(--text);
 }
 
 /* Index page */
@@ -44,7 +130,7 @@ h2 a {
 
 .index .intro {
     margin-bottom: 20px;
-    color: #555;
+    color: var(--text-intro);
 }
 
 .index ul {
@@ -54,7 +140,7 @@ h2 a {
 
 .index li {
     padding: 8px 0;
-    border-bottom: 1px solid #f0f0f0;
+    border-bottom: 1px solid var(--border-light);
 }
 
 .index li:last-child {
@@ -89,12 +175,12 @@ td {
 td.docs {
     width: 40%;
     padding-right: 30px;
-    color: #444;
+    color: var(--text-docs);
 }
 
 td.code {
     width: 60%;
-    background: #f8f8f8;
+    background: var(--code-bg);
     position: relative;
 }
 
@@ -113,7 +199,7 @@ td.docs ol {
 }
 
 td.docs code {
-    background: #f0f0f0;
+    background: var(--inline-code-bg);
     padding: 2px 5px;
     border-radius: 3px;
     font-family: 'Menlo', 'Monaco', 'Courier New', monospace;
@@ -156,22 +242,22 @@ td.code code {
 }
 
 .label-posix {
-    background: #e8f5e9;
-    color: #2e7d32;
+    background: var(--posix-bg);
+    color: var(--posix-fg);
 }
 
 .label-bash {
-    background: #fff3e0;
-    color: #ef6c00;
+    background: var(--bash-bg);
+    color: var(--bash-fg);
 }
 
 /* Inline bash sections */
 tr.bash-section {
-    background: linear-gradient(90deg, #fff9f0 40%, #fff5e6 40%);
+    background: linear-gradient(90deg, var(--bash-docs-bg) 40%, var(--bash-code-bg) 40%);
 }
 
 tr.bash-section td.docs {
-    border-left: 3px solid #ef6c00;
+    border-left: 3px solid var(--bash-border);
     padding-left: 12px;
 }
 
@@ -182,7 +268,7 @@ tr.bash-section td.docs .label-bash {
 }
 
 tr.bash-section td.code {
-    background: #fff5e6;
+    background: var(--bash-code-bg);
 }
 
 /* Code header with copy button */
@@ -197,27 +283,27 @@ tr.bash-section td.code {
     padding: 4px 10px;
     font-size: 11px;
     font-weight: 500;
-    color: #666;
-    background: #fff;
-    border: 1px solid #ddd;
+    color: var(--btn-fg);
+    background: var(--btn-bg);
+    border: 1px solid var(--btn-border);
     border-radius: 3px;
     cursor: pointer;
     transition: all 0.15s ease;
 }
 
 .copy-btn:hover {
-    background: #f5f5f5;
-    border-color: #ccc;
+    background: var(--btn-hover-bg);
+    border-color: var(--btn-hover-border);
 }
 
 .copy-btn:active {
-    background: #eee;
+    background: var(--btn-active-bg);
 }
 
 .copy-btn.copied {
-    color: #2e7d32;
-    border-color: #2e7d32;
-    background: #e8f5e9;
+    color: var(--posix-fg);
+    border-color: var(--posix-fg);
+    background: var(--posix-bg);
 }
 
 /* Edit link */
@@ -225,9 +311,9 @@ tr.bash-section td.code {
     padding: 4px 10px;
     font-size: 11px;
     font-weight: 500;
-    color: #666;
-    background: #fff;
-    border: 1px solid #ddd;
+    color: var(--btn-fg);
+    background: var(--btn-bg);
+    border: 1px solid var(--btn-border);
     border-radius: 3px;
     margin-right: 8px;
     text-decoration: none;
@@ -235,8 +321,8 @@ tr.bash-section td.code {
 }
 
 .edit-link:hover {
-    background: #f5f5f5;
-    border-color: #ccc;
+    background: var(--btn-hover-bg);
+    border-color: var(--btn-hover-border);
     text-decoration: none;
 }
 
@@ -252,24 +338,24 @@ tr.output-row td.code {
 tr.output-row td.code .output-label {
     font-size: 11px;
     font-weight: 600;
-    color: #999;
+    color: var(--text-muted);
     text-transform: uppercase;
     margin-bottom: 5px;
     padding-top: 10px;
-    border-top: 1px dashed #ddd;
+    border-top: 1px dashed var(--output-border);
 }
 
 tr.output-row td.code.output pre {
     font-family: 'Menlo', 'Monaco', 'Courier New', monospace;
     font-size: 13px;
     line-height: 1.5;
-    color: #555;
+    color: var(--output-text);
     white-space: pre-wrap;
     word-wrap: break-word;
 }
 
 tr.output-row.bash-section td.code .output-label {
-    border-top-color: #ffcc80;
+    border-top-color: var(--bash-output-border);
 }
 
 /* Separator between sub-examples */
@@ -279,7 +365,7 @@ tr.separator td {
 
 tr.separator hr {
     border: none;
-    border-top: 1px solid #e0e0e0;
+    border-top: 1px solid var(--separator);
     margin: 0;
 }
 
@@ -295,7 +381,7 @@ table tr.separator:last-child hr {
 .next {
     margin-top: 30px;
     padding-top: 20px;
-    border-top: 1px solid #eee;
+    border-top: 1px solid var(--border);
     text-align: center;
 }
 
@@ -303,14 +389,15 @@ table tr.separator:last-child hr {
 .footer {
     margin-top: 30px;
     padding-top: 20px;
-    border-top: 1px solid #eee;
-    color: #999;
+    border-top: 1px solid var(--border);
+    color: var(--text-muted);
     font-size: 12px;
     text-align: center;
 }
 
 .footer a {
-    color: #666;
+    color: var(--text-intro);
+    text-decoration: underline;
 }
 
 /* Responsive */
@@ -330,7 +417,7 @@ table tr.separator:last-child hr {
 
     td.code {
         border-left: none;
-        border-top: 1px solid #eee;
+        border-top: 1px solid var(--border);
     }
 
     tr.output-row td.docs {
