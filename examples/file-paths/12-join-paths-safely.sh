@@ -5,7 +5,7 @@
 # trims these to produce clean paths.
 
 join_path() {
-    printf '%s/%s\n' "${1%/}" "${2#/}"
+    echo "${1%/}/${2#/}"
 }
 
 echo "=== Various input combinations ==="

@@ -5,9 +5,10 @@
 # To preserve trailing newlines, append a character
 # and then remove it with parameter expansion.
 
-output="$(printf "Hello\n")"
+# shellcheck disable=SC2116
+output="$(echo "Hello")"
 echo "Output: '$output'"
 
-output="$(printf "Hello\n"; printf x)"
+output="$(echo "Hello"; echo x)"
 output="${output%x}"
 echo "Preserved: '$output'"

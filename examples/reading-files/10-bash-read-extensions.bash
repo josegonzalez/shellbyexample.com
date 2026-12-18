@@ -31,7 +31,11 @@ echo "  Got: $value"
 # faster and simpler than a while-read loop
 echo ""
 echo "=== mapfile (array loading) ==="
-printf "alpha\nbeta\ngamma\n" >/tmp/greek.txt
+cat >/tmp/greek.txt <<'EOF'
+alpha
+beta
+gamma
+EOF
 mapfile -t lines </tmp/greek.txt
 echo "  Count: ${#lines[@]}"
 echo "  First: ${lines[0]}"

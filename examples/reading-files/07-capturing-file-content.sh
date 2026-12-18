@@ -21,7 +21,11 @@ echo "$content"
 # `$1`, `$2`, etc. for each line.
 echo ""
 echo "=== Lines as positional parameters ==="
-printf "apple\nbanana\ncherry\n" >/tmp/fruits.txt
+cat >/tmp/fruits.txt <<'EOF'
+apple
+banana
+cherry
+EOF
 
 set --
 while IFS= read -r line; do
