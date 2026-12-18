@@ -1,0 +1,4 @@
+Dashes: --------------------
+Pattern: ababababab
+String Manipulation
+===================

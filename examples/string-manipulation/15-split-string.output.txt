@@ -1,0 +1,7 @@
+Splitting: apple,banana,cherry
+  Parts: 3
+  First: apple
+  Last:  cherry
+  Fruit: apple
+  Fruit: banana
+  Fruit: cherry

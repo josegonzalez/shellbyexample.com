@@ -1,0 +1,6 @@
+Value:  Hello, World!
+Braced: Hello, World!
+Length: 13
+Joined: Shell by Example
+Without braces: .txt
+With braces:    report_backup.txt

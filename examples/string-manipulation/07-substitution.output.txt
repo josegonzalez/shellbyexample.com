@@ -1,0 +1,7 @@
+Original:      hello world world
+Replace first: hello universe world
+Replace all:   hello universe universe
+At start:      hi world world
+At end:        hello world planet
+Delete 'o':    hell wrld wrld
+File name: Quarterly_Report_Final.txt
