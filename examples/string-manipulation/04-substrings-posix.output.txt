@@ -1,0 +1,5 @@
+Date: 2026-12-17
+Year with cut:  2026
+Month with cut: 12
+Year with expr: 2026
+User with expr: jdoe

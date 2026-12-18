@@ -1,0 +1,5 @@
+File: backup-2026.tar.gz
+  starts with 'backup-'
+  ends with '.tar.gz'
+  contains '2026'
+  is not literally '*.zip'

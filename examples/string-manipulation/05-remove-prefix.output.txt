@@ -1,0 +1,6 @@
+URL: https://example.com/docs/index.html
+Without scheme: example.com/docs/index.html
+Shortest */ (#):  /example.com/docs/index.html
+Longest  */ (##): index.html
+Setting: timeout=30
+Value:   30

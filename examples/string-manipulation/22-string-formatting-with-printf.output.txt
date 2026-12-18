@@ -1,3 +1,0 @@
-Padded: |     hello|
-Left:   |hello     |
-String manipulation examples complete

@@ -1,2 +1,0 @@
-String: 'Hello, World!'
-Length: 13

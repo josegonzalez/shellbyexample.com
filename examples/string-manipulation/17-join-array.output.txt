@@ -1,0 +1,4 @@
+Default:   apple banana cherry
+Comma:     apple,banana,cherry
+Pipe:      apple|banana|cherry
+Two chars: apple,banana,cherry

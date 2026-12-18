@@ -1,0 +1,7 @@
+Color (:-): blue
+Color after :- is still empty: ''
+Color (:=): green
+Color after := is now set: 'green'
+Flags: ls -l
+Flags: ls
+output_dir is required but was not set

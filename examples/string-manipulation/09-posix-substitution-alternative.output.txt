@@ -1,3 +1,0 @@
-POSIX substitution with sed:
-  Replace first: hello universe world
-  Replace all: hello universe universe

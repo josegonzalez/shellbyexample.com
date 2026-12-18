@@ -1,0 +1,6 @@
+Date:  2026-12-17
+Year:  2026
+Month: 12
+Day:   17
+From position 7: World!
+Last 6 chars:    World!

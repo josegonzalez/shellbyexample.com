@@ -1,0 +1,3 @@
+Padded:         '   hello world   '
+With sed:       'hello world'
+With expansion: 'hello world'

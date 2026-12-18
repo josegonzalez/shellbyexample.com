@@ -1,0 +1,9 @@
+Splitting: apple,banana,cherry
+  Parts: 3
+  Fruit: apple
+  Fruit: banana
+  Fruit: cherry
+Search path has 3 directories:
+  /usr/local/bin
+  /usr/bin
+  /bin

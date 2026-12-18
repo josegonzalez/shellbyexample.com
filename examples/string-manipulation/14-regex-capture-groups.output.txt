@@ -1,0 +1,6 @@
+Version string: app-v1.12.3
+  Whole match: v1.12.3
+  Major:       1
+  Minor:       12
+  Patch:       3
+No version found in 'app-latest'

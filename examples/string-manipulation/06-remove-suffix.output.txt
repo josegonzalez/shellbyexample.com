@@ -1,0 +1,6 @@
+File: document.backup.tar.gz
+Without .gz:        document.backup.tar
+Shortest .* (%):    document.backup.tar
+Longest  .* (%%):   document
+Last extension:     gz
+Key: timeout, Value: 30

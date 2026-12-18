@@ -1,0 +1,7 @@
+Original:  hello World
+Uppercase: HELLO WORLD
+Lowercase: hello world
+yes -> confirmed
+YES -> confirmed
+Yes -> confirmed
+no -> cancelled

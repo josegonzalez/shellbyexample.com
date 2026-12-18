@@ -1,0 +1,5 @@
+With basename:  report
+With expansion: report
+Rename notes.txt -> notes.md
+Rename todo.txt -> todo.md
+Rename ideas.txt -> ideas.md
