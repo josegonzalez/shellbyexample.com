@@ -1,4 +1,0 @@
-Subshell demo:
-  In subshell: /tmp
-  After subshell: /root
-  x is: unset

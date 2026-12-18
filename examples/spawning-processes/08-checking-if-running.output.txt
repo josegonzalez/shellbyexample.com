@@ -1,0 +1,2 @@
+Process 7 is running
+Process 7 has exited

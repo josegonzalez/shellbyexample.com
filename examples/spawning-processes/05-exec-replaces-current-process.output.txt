@@ -1,3 +1,0 @@
-Before exec
-This replaces the subshell
-After subshell

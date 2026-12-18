@@ -1,0 +1,7 @@
+Script PID: 6
+Script BASHPID: 6
+Command group PID: 6
+Command group BASHPID: 6
+Subshell PID: 6
+Subshell BASHPID: 7
+Background job PID: 8

@@ -1,0 +1,6 @@
+Started long-running job 1
+Started long-running job 2
+Started long-running job 3
+Exiting early...
+Stopping background jobs
+Cleanup complete

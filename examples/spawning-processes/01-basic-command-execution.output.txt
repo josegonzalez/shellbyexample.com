@@ -1,3 +1,0 @@
-/tmp/hello.txt
-/tmp/hello_world.txt
-/tmp/hello_world_2.txt

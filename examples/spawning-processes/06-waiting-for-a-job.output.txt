@@ -1,0 +1,2 @@
+First job exited with status: 0
+Second job failed with status: 3

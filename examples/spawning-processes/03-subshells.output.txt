@@ -1,0 +1,2 @@
+Inside subshell: dir=/tmp name=subshell
+After subshell:  dir=/ name=parent

@@ -1,0 +1,3 @@
+Wrapper: setting up the environment
+Program: Hello from the replacement process
+Back in the main script

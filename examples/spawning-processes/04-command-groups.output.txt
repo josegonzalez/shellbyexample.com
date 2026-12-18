@@ -1,0 +1,3 @@
+Inside group: dir=/tmp name=group
+After group:  dir=/tmp name=group
+Lines written: 2

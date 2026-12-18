@@ -1,0 +1,16 @@
+=== Compare two command outputs ===
+--- /dev/fd/63
++++ /dev/fd/62
+@@ -1,2 +1,2 @@
+ apple
+-banana
++cherry
+=== Feed a loop without a pipe ===
+Read: apple
+Read: banana
+Read: cherry
+Counted 3 fruits
+=== Write to a command as if it were a file ===
+apple
+banana
+cherry

@@ -1,0 +1,7 @@
+Fruits: apple banana cherry
+Processing apple
+Processing banana
+Processing cherry
+ 2 ./one.txt
+ 3 ./two.txt
+ 5 total
