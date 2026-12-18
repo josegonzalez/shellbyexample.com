@@ -1,0 +1,16 @@
+Shuffled:
+Alice
+Eve
+Carol
+Dave
+Bob
+Two winners:
+Alice
+Dave
+Random color: blue
+1 to 100: 27
+1 to 10 in random order: 9 5 1 3 8 10 6 2 4 7
+Using shuf:
+three
+two
+one

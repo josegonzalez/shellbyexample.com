@@ -1,0 +1,9 @@
+Index 2 of 5: cherry
+Pick 1: banana
+Pick 2: apple
+Pick 3: banana
+Draw 1: queen
+Draw 2: ten
+Draw 3: ace
+Left in deck: king jack
+Random file: /tmp/random-demo/a.txt

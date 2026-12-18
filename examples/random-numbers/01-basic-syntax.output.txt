@@ -1,0 +1,5 @@
+A random number: 23525
+Another one:     30321
+And another:     3276
+Saved number:    21490
+Still the same:  21490

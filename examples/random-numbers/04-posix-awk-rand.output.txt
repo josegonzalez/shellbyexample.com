@@ -1,0 +1,6 @@
+A fraction: 0.454808
+Die roll: 3
+1 to 100: 46
+Five rolls: 3 2 3 4 4
+Seed 42: 51 71
+Seed 42: 51 71
