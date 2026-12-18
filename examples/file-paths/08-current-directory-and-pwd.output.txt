@@ -1,0 +1,4 @@
+PWD variable: /tmp
+pwd command:  /tmp
+
+Script running in: /tmp

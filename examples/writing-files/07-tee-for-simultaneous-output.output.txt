@@ -1,0 +1,14 @@
+=== Basic tee ===
+Hello from tee
+
+=== After tee -a ===
+Hello from tee
+Another line
+
+=== Multiple files ===
+copy1: Shared content
+copy2: Shared content
+
+=== Pipeline with tee ===
+all: 1 2 3 4 5 
+filtered: 1 2 4 5 

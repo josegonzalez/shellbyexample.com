@@ -1,0 +1,9 @@
+With extension: report.txt
+Without .txt:   report
+
+=== Rebuild with new extension ===
+Original: /home/user/documents/report.txt
+Converted: /home/user/documents/report.pdf
+
+=== Non-matching suffix ===
+Strip .csv from report.txt: report.txt

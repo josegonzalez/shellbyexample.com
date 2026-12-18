@@ -1,0 +1,6 @@
+Path: /usr/local/bin/script
+Components:
+  usr
+  local
+  bin
+  script

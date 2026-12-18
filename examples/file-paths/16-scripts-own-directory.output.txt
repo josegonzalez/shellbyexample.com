@@ -1,0 +1,2 @@
+Script path ($0): /script
+Script directory:  /

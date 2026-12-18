@@ -1,0 +1,12 @@
+/script: line 18: can't create /tmp/noclobber.txt: File exists
+cat: /tmp/noclobber-err.txt: No such file or directory
+=== Conditional write ===
+Original
+
+=== Noclobber blocked overwrite ===
+existing
+error: 
+>| forces it: forced
+
+=== Atomic write ===
+Important data

@@ -1,0 +1,6 @@
+=== Relative path ===
+From /tmp/project/src to /tmp/project/docs/guide.txt:
+../docs/guide.txt
+
+From /tmp/project to /tmp/project/docs/guide.txt:
+docs/guide.txt

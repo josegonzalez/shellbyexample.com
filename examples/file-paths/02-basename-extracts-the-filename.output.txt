@@ -1,0 +1,5 @@
+Full path: /home/user/documents/report.txt
+Filename: report.txt
+
+Directory path: /usr/local/bin
+Last component: bin

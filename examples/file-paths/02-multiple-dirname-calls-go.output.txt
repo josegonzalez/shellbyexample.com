@@ -1,1 +1,0 @@
-Parent: /home/user

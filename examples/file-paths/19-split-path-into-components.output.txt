@@ -1,5 +1,0 @@
-Path components:
-  usr
-  local
-  bin
-  script

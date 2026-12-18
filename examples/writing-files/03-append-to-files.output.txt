@@ -1,0 +1,13 @@
+=== Appended lines ===
+Line 1
+Line 2
+Line 3
+
+=== Build log ===
+
+[Wed Jan  1 10:00:00 UTC 2025] download
+[Wed Jan  1 10:00:00 UTC 2025] compile
+[Wed Jan  1 10:00:00 UTC 2025] install
+
+=== Created via append ===
+First entry

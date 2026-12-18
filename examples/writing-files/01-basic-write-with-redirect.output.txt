@@ -1,0 +1,8 @@
+=== Created file ===
+Hello, World!
+
+=== After overwrite ===
+Second version
+
+=== Command output to file ===
+Wed Jan  1 10:00:00 UTC 2025

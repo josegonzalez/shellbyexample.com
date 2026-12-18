@@ -1,0 +1,8 @@
+=== Single extensions ===
+report.txt  -> txt
+image.png   -> png
+noext       -> ''
+
+=== Double extensions ===
+archive.tar.gz last ext:  gz
+archive.tar.gz full ext:  tar.gz

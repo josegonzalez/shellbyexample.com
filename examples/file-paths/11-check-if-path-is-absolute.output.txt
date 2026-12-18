@@ -1,0 +1,5 @@
+=== Checking paths ===
+/home/user is absolute
+relative/path is relative
+./local is relative
+/ is absolute

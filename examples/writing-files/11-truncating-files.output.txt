@@ -1,0 +1,8 @@
+=== Before truncate ===
+size: 18 bytes
+
+=== After truncate ===
+size: 0 bytes
+
+=== After bare > ===
+size: 0 bytes
