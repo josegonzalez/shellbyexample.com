@@ -19,8 +19,8 @@ printf 'Windows path: C:\\Users\n'
 printf 'Octal 101: \101\n'
 
 # Escapes are only interpreted in the format string, not
-# in arguments passed to `%s`. The next example shows
-# how to change that.
+# in arguments passed to `%s`. The `%b` example later
+# shows how to change that.
 printf '%s\n' 'Tab:\tnot expanded'
 
 # Many shells, including bash, also accept `\xHH` for a

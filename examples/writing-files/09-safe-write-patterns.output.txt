@@ -1,10 +1,10 @@
-/script: line 18: can't create /tmp/noclobber.txt: File exists
-cat: /tmp/noclobber-err.txt: No such file or directory
 === Conditional write ===
 Original
+/script: line 18: can't create /tmp/noclobber.txt: File exists
 
 === Noclobber blocked overwrite ===
 existing
+cat: /tmp/noclobber-err.txt: No such file or directory
 error: 
 >| forces it: forced
 

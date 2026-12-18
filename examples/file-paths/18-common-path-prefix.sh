@@ -5,7 +5,10 @@
 # the common leading substring.
 
 common_prefix() {
-    printf '%s\n%s\n' "$1" "$2" | sed -e 'N;s/^\(.*\).*\n\1.*$/\1/'
+    sed -e 'N;s/^\(.*\).*\n\1.*$/\1/' <<EOF
+$1
+$2
+EOF
 }
 
 echo "=== Common prefixes ==="

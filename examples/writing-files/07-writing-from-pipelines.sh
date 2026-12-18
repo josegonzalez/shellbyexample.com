@@ -17,13 +17,23 @@ echo "=== Filtered config ==="
 cat /tmp/clean.conf
 
 # Sort and deduplicate
-printf "banana\napple\nbanana\ncherry\napple\n" | sort -u >/tmp/unique.txt
+cat <<'EOF' | sort -u >/tmp/unique.txt
+banana
+apple
+banana
+cherry
+apple
+EOF
 echo ""
 echo "=== Sorted unique ==="
 cat /tmp/unique.txt
 
 # Transform data with awk and save the result
-printf "alice 100\nbob 200\ncarol 150\n" | awk '{print $1, $2 * 1.1}' >/tmp/adjusted.txt
+cat <<'EOF' | awk '{print $1, $2 * 1.1}' >/tmp/adjusted.txt
+alice 100
+bob 200
+carol 150
+EOF
 echo ""
 echo "=== Adjusted values ==="
 cat /tmp/adjusted.txt

@@ -9,7 +9,9 @@
 
 # Reading piped input line by line
 echo "=== Pipe into while-read ==="
-printf "one\ntwo\nthree\n" | while IFS= read -r line; do
+echo "one
+two
+three" | while IFS= read -r line; do
     echo "  got: $line"
 done
 

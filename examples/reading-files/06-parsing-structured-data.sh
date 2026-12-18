@@ -19,6 +19,10 @@ done </tmp/staff.csv
 # A subtle bug: if the file's last line has no trailing
 # newline, `read` returns false and the line is skipped.
 # Adding `|| [ -n "$line" ]` catches this case.
+#
+# `printf` is used to create the file because, unlike
+# `echo` or a here-document, it doesn't add a newline at
+# the end. The printf section covers it in detail.
 echo ""
 echo "=== Handling missing final newline ==="
 printf "red:apple\ngreen:pear" >/tmp/colors.txt
