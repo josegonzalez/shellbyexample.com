@@ -1,0 +1,3 @@
+Hello, World!
+No newline here. This continues the same line.
+Welcome back, Alice.

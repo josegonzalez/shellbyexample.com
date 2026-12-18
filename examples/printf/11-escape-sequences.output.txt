@@ -1,0 +1,7 @@
+Line one
+Line two
+Name	Size
+notes	512
+Windows path: C:\Users
+Octal 101: A
+Tab:\tnot expanded

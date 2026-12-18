@@ -1,2 +1,0 @@
-Zero-padded: 00042
-Zero-padded: 00003.14

@@ -1,0 +1,5 @@
+Alice is 30 years old
+Alice has $1520.50 in the bank
+30 is 0 years old
+Exit status: 1
+8 x 3 = 24

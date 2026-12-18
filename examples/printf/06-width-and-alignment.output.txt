@@ -1,0 +1,9 @@
+|     right|
+|left      |
+|        42|
+|42        |
+|much longer than five|
+Name         Size
+notes.txt     512
+photo.jpg  204800
+a.out          16

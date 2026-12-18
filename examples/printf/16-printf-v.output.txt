@@ -1,0 +1,6 @@
+Filename: backup-007.tar
+Captured: [Total: 42
+]
+Label: item-01
+Label: item-02
+Label: item-03

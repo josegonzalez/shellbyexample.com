@@ -1,0 +1,12 @@
+Item: apple
+Item: banana
+Item: cherry
+alice    30
+bob      25
+carol    41
+Processing first.txt
+Processing second.txt
+Processing third.txt
+a=1
+b=
+[]

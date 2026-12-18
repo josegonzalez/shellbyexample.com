@@ -1,0 +1,6 @@
+echo:   []
+printf: [-n]
+Path: C:\temp\new
+apples     5
+kiwis     12
+bananas  120

@@ -1,0 +1,6 @@
+Use  to print strings
+Use %s to print strings
+Unsafe: report
+ew.txt
+Safe:   report\new.txt
+-- separator --

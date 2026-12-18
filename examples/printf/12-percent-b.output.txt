@@ -1,0 +1,6 @@
+With %s:
+Line one\nLine two\tTabbed
+With %b:
+Line one
+Line two	Tabbed
+Octal: A

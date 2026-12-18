@@ -1,0 +1,9 @@
+Padded: 00042
+Padded: 00003.14
+img-001.jpg
+img-002.jpg
+img-010.jpg
+Time: 09:05:30
+Change: +15
+Change: -3
+Change: +2.5%
