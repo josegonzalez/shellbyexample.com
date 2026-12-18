@@ -170,6 +170,8 @@ func TestParseExample_Errors(t *testing.T) {
 	tests := []struct {
 		name      string
 		exampleID string
+		files     []string
+		setup     bool
 		errMsg    string
 	}{
 		{
@@ -180,13 +182,37 @@ func TestParseExample_Errors(t *testing.T) {
 		{
 			name:      "no sub-example files",
 			exampleID: "empty-dir",
+			setup:     true,
+			errMsg:    "no sub-example files found",
+		},
+		{
+			name:      "only non-matching files",
+			exampleID: "no-scripts",
+			files:     []string{"README.md", "1-bad.sh", "01-output.txt"},
+			setup:     true,
 			errMsg:    "no sub-example files found",
 		},
 	}
 
 	for _, tt := range tests {
 		t.Run(tt.name, func(t *testing.T) {
-			_, err := parseExample("testdata", tt.exampleID)
+			// Git does not track empty directories, so build example
+			// directories at test time instead of relying on testdata.
+			baseDir := "testdata"
+			if tt.setup {
+				baseDir = t.TempDir()
+				exampleDir := filepath.Join(baseDir, "examples", tt.exampleID)
+				if err := os.MkdirAll(exampleDir, 0755); err != nil {
+					t.Fatalf("creating example dir: %v", err)
+				}
+				for _, f := range tt.files {
+					if err := os.WriteFile(filepath.Join(exampleDir, f), []byte("#!/bin/sh\necho hello\n"), 0644); err != nil {
+						t.Fatalf("creating %s: %v", f, err)
+					}
+				}
+			}
+
+			_, err := parseExample(baseDir, tt.exampleID)
 			if err == nil {
 				t.Fatal("expected error, got nil")
 			}
