@@ -1,3 +1,0 @@
-apple 20
-banana 40
-cherry 30

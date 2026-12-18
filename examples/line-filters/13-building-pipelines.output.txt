@@ -1,0 +1,7 @@
+=== Top failing pages ===
+      3 /api/orders
+      2 /missing
+=== Formatted report ===
+  /api/orders  failures: 3
+  /missing     failures: 2
+  /old-page    failures: 1

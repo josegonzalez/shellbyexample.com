@@ -1,2 +1,0 @@
-  Red fruit: apple (10, red)
-  Red fruit: cherry (15, red)

@@ -1,0 +1,15 @@
+=== uniq on unsorted input ===
+red
+blue
+red
+=== sort | uniq ===
+blue
+red
+=== Count with uniq -c ===
+      2 blue
+      1 green
+      3 red
+=== Most common first ===
+      3 red
+      2 blue
+      1 green

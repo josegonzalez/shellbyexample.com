@@ -1,5 +1,0 @@
-Skip header:
-name,age,city
-  Alice (age 30) from NYC
-  Bob (age 25) from LA
-  Carol (age 35) from Chicago

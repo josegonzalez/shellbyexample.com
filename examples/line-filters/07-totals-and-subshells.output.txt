@@ -1,0 +1,6 @@
+=== Piped loop ===
+  Total after loop: 0
+=== Redirected loop ===
+  Total after loop: 60
+=== Grouped with the pipe ===
+  Total inside group: 60

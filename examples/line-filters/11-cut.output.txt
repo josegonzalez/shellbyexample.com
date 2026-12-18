@@ -1,0 +1,16 @@
+=== Names (-f1) ===
+alice
+bob
+carol
+=== Name and job (-f1,3) ===
+alice:engineer
+bob:designer
+carol:manager
+=== Age to city (-f2-4) ===
+30:engineer:NYC
+25:designer:LA
+35:manager:Chicago
+=== Same fields with read ===
+alice:engineer
+bob:designer
+carol:manager

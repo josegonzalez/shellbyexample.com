@@ -1,2 +1,0 @@
-Extract fields with cut:
-age

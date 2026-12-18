@@ -1,0 +1,24 @@
+=== Alphabetical ===
+apple
+banana
+cherry
+=== Reversed ===
+cherry
+banana
+apple
+=== Text order ===
+10
+2
+9
+=== Numeric order (-n) ===
+2
+9
+10
+=== Unique (-u) ===
+blue
+green
+red
+=== By the age column (-t, -k2n) ===
+bob,25
+alice,30
+carol,35

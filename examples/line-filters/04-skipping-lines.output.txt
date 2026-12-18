@@ -1,0 +1,8 @@
+=== Skip blanks and comments ===
+  server: web1
+  server: web2
+  server: db2
+=== Skip the header ===
+  columns: name,age,city
+  Alice (age 30) from NYC
+  Bob (age 25) from LA

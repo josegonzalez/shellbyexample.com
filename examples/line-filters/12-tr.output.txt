@@ -1,0 +1,11 @@
+=== Change case ===
+HELLO
+WORLD
+=== Join lines ===
+a b c 
+=== Delete digits (-d) ===
+order  shipped
+box  lost
+=== Squeeze spaces (-s) ===
+order shipped
+box lost

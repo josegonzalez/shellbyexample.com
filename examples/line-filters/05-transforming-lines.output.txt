@@ -1,0 +1,12 @@
+=== Change the extension ===
+  report.md
+  notes.md
+  todo.md
+=== tr once per line (slow) ===
+  REPORT.TXT
+  NOTES.TXT
+  TODO.TXT
+=== tr once for the whole stream (fast) ===
+REPORT.TXT
+NOTES.TXT
+TODO.TXT
