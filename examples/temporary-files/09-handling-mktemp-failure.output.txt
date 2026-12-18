@@ -1,0 +1,2 @@
+Could not create temp file
+Exit status: 1

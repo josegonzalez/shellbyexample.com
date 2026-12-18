@@ -1,3 +1,0 @@
-Cleanup demo:
-Files: /tmp/tmp.stab000000, /tmp/tmp.stab000001
-Dir: /tmp/tmp.stab000002

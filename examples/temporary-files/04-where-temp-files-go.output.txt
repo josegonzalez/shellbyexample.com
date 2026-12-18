@@ -1,0 +1,3 @@
+TMPDIR is: unset
+Default location: /tmp/myapp.stab00
+With TMPDIR=/tmp/scratch: /tmp/scratch/myapp.stab01

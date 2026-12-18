@@ -1,0 +1,3 @@
+Working with /tmp/tmp.stab000000
+Something went wrong, exiting early
+Cleaned up: /tmp/tmp.stab000000

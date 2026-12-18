@@ -1,0 +1,3 @@
+Prefix 'myapp': /tmp/myapp.stab00
+Ten X's: /tmp/myapp.stab000001
+Two X's: rejected

@@ -1,2 +1,0 @@
-Created temp file: /tmp/tmp.stab000000
-Hello, temp!

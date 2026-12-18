@@ -1,0 +1,5 @@
+Created temp dir: /tmp/tmp.stab000000
+Contents:
+input.txt
+output.txt
+Templated temp dir: /tmp/myapp.stab01
