@@ -1,0 +1,5 @@
+/tmp/checks/full: directory
+/tmp/checks/file.txt: exists, but not a directory
+/tmp/checks/missing: does not exist
+/tmp/checks/full has contents
+/tmp/checks/empty is empty

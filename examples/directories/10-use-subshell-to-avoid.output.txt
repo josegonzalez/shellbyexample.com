@@ -1,2 +1,0 @@
-In subshell: /tmp/testdir
-Still in: /tmp

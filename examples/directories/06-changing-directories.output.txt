@@ -1,0 +1,11 @@
+Starting in: /tmp
+After cd: /tmp/app
+ls with no path:
+logs
+OLDPWD: /tmp
+After cd -: /tmp
+cd failed, still in: /tmp
+HOME: /root
+Unquoted: /root
+Quoted: ~
+After plain cd: /root

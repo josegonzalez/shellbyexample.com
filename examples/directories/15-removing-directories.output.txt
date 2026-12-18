@@ -1,0 +1,4 @@
+rmdir refused: /tmp/cache is not empty
+After rmdir -p, /tmp/cache holds: data.bin
+/tmp/cache removed
+Refused: dir is empty

@@ -1,0 +1,27 @@
+A glob only sees the top level:
+  /tmp/site/blog
+  /tmp/site/css
+  /tmp/site/index.html
+find sees everything:
+/tmp/site
+/tmp/site/blog
+/tmp/site/blog/2024
+/tmp/site/blog/2024/recap.html
+/tmp/site/blog/post.html
+/tmp/site/css
+/tmp/site/css/style.css
+/tmp/site/index.html
+Only files:
+/tmp/site/blog/2024/recap.html
+/tmp/site/blog/post.html
+/tmp/site/css/style.css
+/tmp/site/index.html
+Only directories:
+/tmp/site
+/tmp/site/blog
+/tmp/site/blog/2024
+/tmp/site/css
+Only .html files:
+/tmp/site/blog/2024/recap.html
+/tmp/site/blog/post.html
+/tmp/site/index.html

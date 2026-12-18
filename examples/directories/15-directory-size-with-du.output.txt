@@ -1,3 +1,0 @@
-Directory sizes:
-4.0K	/tmp/testdir
-0	/tmp/findtest

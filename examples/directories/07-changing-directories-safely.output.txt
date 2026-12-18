@@ -1,0 +1,8 @@
+Before: /tmp
+Inside subshell: /tmp/project/build
+app.o
+After: /tmp
+Inside subshell, status=built
+Outside, status=unset
+Listing /tmp/project from a subshell:
+build

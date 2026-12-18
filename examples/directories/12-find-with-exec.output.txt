@@ -1,0 +1,10 @@
+Line counts:
+1 /tmp/notes/todo.txt
+2 /tmp/notes/work/meetings.txt
+Backed up:
+meetings.txt
+todo.txt
+One wc for all files:
+ 1 /tmp/notes/todo.txt
+ 2 /tmp/notes/work/meetings.txt
+ 3 total

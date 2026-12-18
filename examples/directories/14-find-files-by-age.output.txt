@@ -1,3 +1,0 @@
-Files modified in last day:
-/tmp/findtest/file2.txt
-/tmp/findtest/file1.txt
