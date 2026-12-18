@@ -1,0 +1,3 @@
+Created temp file: /tmp/tmp.stab000000
+Contents: Hello, temp!
+Removed: /tmp/tmp.stab000000

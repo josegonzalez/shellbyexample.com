@@ -1,0 +1,5 @@
+Config file: /tmp/tmp.stab000000
+  name -> demo
+  port -> 8080
+  debug -> false
+Settings: 3

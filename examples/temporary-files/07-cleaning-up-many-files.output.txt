@@ -1,0 +1,6 @@
+Tracking two files: /tmp/tmp.stab000000 /tmp/tmp.stab000001
+Files in /tmp/tmp.stab000002:
+counts.txt
+report.txt
+sorted.txt
+Removed /tmp/tmp.stab000002 and everything in it

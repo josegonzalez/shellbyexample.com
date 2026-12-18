@@ -1,0 +1,4 @@
+Report built in /tmp/report.stab00:
+users: 42
+orders: 17
+errors: 0

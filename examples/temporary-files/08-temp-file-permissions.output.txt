@@ -1,0 +1,3 @@
+Redirect:  -rw-r--r--
+mktemp:    -rw-------
+mktemp -d: drwx------
