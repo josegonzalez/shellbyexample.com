@@ -59,7 +59,7 @@ examples/
 | -------------- | ---------------------------------------- |
 | `example.tmpl` | HTML template for individual examples    |
 | `index.tmpl`   | HTML template for the index page         |
-| `site.css`     | Stylesheet for the site                  |
+| `site.css`     | Stylesheet with light and dark themes    |
 | `clipboard.js` | JavaScript for copy-to-clipboard feature |
 
 ## Makefile Targets

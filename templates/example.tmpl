@@ -1,13 +1,14 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="light dark">
     <title>Shell by Example: {{.Name}}</title>
     <link rel="stylesheet" href="site.css">
 </head>
 <body>
-    <div class="example" id="{{.ID}}">
+    <main class="example" id="{{.ID}}">
         <h2>
             <a href="index.html">Shell by Example</a>: {{.Name}}
             {{if .IsBash}}<span class="label label-bash">Bash</span>{{else if .HasBashMix}}<span class="label label-posix">POSIX</span> <span class="label label-bash">+ Bash</span>{{else}}<span class="label label-posix">POSIX</span>{{end}}
@@ -52,7 +53,7 @@
             | inspired by <a href="https://gobyexample.com">Go by Example</a>
             | <a href="https://github.com/josegonzalez/shellbyexample.com">source</a>
         </p>
-    </div>
+    </main>
     <script src="clipboard.js"></script>
 </body>
 </html>
