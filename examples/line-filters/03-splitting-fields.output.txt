@@ -1,0 +1,9 @@
+=== Reorder columns ===
+  red apple: 10
+  yellow banana: 20
+=== Change the delimiter ===
+  alice:30:engineer
+  bob:25:designer
+=== Rest of the line ===
+  level=ERROR message=disk is full
+  level=INFO message=backup finished

@@ -1,4 +1,8 @@
-Number lines:
-  1: first
-  2: second
-  3: third
+=== Number every line ===
+  1: starting server
+  2: ERROR missing config
+  3: listening on port 8080
+  4: ERROR connection refused
+=== Number only the errors (grep -n) ===
+2:ERROR missing config
+4:ERROR connection refused

@@ -1,0 +1,8 @@
+=== grep: matching lines ===
+  apple (10)
+=== grep -i: ignore case ===
+  apple (10)
+  Cherry (15)
+=== grep -v: everything else ===
+  banana is yellow
+  date is brown

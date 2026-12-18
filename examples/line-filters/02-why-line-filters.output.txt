@@ -1,0 +1,10 @@
+=== From a file ===
+  [alpha]
+  [beta]
+=== From a command ===
+  [names.txt]
+  [notes.txt]
+  [report.txt]
+=== From another filter ===
+  [names.txt]
+  [notes.txt]

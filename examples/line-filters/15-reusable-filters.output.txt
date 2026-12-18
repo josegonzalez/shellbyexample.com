@@ -1,0 +1,8 @@
+=== strip_comments ===
+port=8080
+name=demo
+host=localhost
+=== strip_comments | sort | format_pairs ===
+host:  localhost
+name:  demo
+port:  8080

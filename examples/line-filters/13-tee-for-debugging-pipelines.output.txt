@@ -1,7 +1,0 @@
-Debug with tee:
-A
-B
-C
-a
-b
-c
