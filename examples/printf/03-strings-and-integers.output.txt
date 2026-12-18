@@ -1,0 +1,8 @@
+User:  alice
+Files: 42
+Initial: a
+Disk usage: 85%
+Negative: -7
+Signed:   7
+Count: 0
+Exit status: 1

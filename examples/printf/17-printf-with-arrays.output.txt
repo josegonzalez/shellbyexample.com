@@ -1,0 +1,10 @@
+- apple
+- banana
+- cherry
+"notes.txt"
+"my report.pdf"
+"photo.jpg"
+apple, banana, cherry, 
+1. apple
+2. banana
+3. cherry

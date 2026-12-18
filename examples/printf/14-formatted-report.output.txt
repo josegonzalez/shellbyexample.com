@@ -1,0 +1,8 @@
+Item           Qty      Price
+------------ ----- ----------
+Notebook         3       4.50
+Pen             12       1.25
+Backpack         1      39.99
+Extra long i     2       7.00
+------------ ----- ----------
+Total                   82.49

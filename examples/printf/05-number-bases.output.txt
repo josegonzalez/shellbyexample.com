@@ -1,0 +1,8 @@
+Decimal 255 in hex:   ff
+Decimal 255 in HEX:   FF
+Decimal 493 in octal: 755
+With prefix: 0xff 0755
+Hex 0xff is 255
+Octal 0755 is 493
+Permissions: 755 (decimal 493)
+Orange: #ffa500

@@ -1,0 +1,4 @@
+Filename: backup-007.tar
+Captured: [Total: 42]
+Unit price: $3.50
+Sale price: $3.50 (no change)

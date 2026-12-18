@@ -1,0 +1,7 @@
+Default: 19.500000
+Price:   $19.50
+Rounded: 2.5
+Whole:   3
+Total:   $59.97
+Large: 6.020000e+06
+Small: 1.23e-04

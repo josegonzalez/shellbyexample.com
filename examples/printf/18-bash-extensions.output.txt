@@ -1,0 +1,6 @@
+Quoted: my\ report\ \(final\).txt
+Command: rm my\ report\ \(final\).txt
+Epoch:  1970-01-01 00:00:00
+Today:  2025-01-01
+[       right]
+[left        ]

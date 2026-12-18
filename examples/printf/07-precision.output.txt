@@ -1,0 +1,9 @@
+Default:    3.141593
+2 places:   3.14
+4 places:   3.1416
+Amount:     5.00
+Amount:  1234.50
+Amount:   100.00
+Short: A very lon
+[A very lon]
+[Short     ]
