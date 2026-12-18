@@ -1,6 +1,0 @@
-Script PID: 7
-Script BASHPID: 7
-Command group PID: 7
-Command group BASHPID: 7
-Subshell PID: 7
-Subshell BASHPID: 8

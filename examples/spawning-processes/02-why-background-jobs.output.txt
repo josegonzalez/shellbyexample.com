@@ -1,0 +1,14 @@
+=== Sequential ===
+  Start A
+  Finish A
+  Start B
+  Finish B
+  Start C
+  Finish C
+=== Parallel ===
+  Start A
+  Start B
+  Start C
+  Finish A
+  Finish B
+  Finish C

@@ -1,0 +1,4 @@
+nohup job wrote: This would survive a hangup
+Jobs before disown: 1
+Jobs after disown: 0
+Stopped disowned job

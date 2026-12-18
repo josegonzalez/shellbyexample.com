@@ -1,0 +1,4 @@
+Starting a foreground sleep...
+Foreground sleep finished
+Started a background sleep with PID 8
+Background sleep finished

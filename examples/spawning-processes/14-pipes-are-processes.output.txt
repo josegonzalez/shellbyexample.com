@@ -1,0 +1,7 @@
+First two fruits in sorted order:
+apple
+banana
+Three lines from an endless producer:
+hello
+hello
+hello
