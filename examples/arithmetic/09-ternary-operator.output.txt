@@ -1,0 +1,6 @@
+Max of 10 and 20: 20
+Min of 10 and 20: 10
+Absolute value of -7: 7
+Requested 0 workers, using 1
+Requested 4 workers, using 4
+Requested 20 workers, using 8

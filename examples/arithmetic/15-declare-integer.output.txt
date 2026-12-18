@@ -1,0 +1,5 @@
+total="5 + 3" gives: 8
+total="total * 2" gives: 16
+Plain variable 10 += 5:   105
+Integer variable 10 += 5: 15
+port="eighty" gives: 0

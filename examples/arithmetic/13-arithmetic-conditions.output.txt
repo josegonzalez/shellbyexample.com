@@ -1,0 +1,7 @@
+Attempts remaining: 3
+Attempts remaining: 2
+Attempts remaining: 1
+Exit status of ((count++)) when count was 0: 1
+count is now: 1
+Exit status of ((++count)): 0
+Exit status of count=$((count + 1)): 0

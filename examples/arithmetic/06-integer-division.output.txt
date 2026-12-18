@@ -1,0 +1,9 @@
+7 / 2 = 3
+9 / 10 = 0
+125 seconds is 2m 5s
+4 is even
+7 is odd
+Divide first:   0%
+Multiply first: 37%
+Rounded: 38%
+Cannot divide by zero

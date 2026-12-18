@@ -1,0 +1,6 @@
+Hex 0xFF  = 255
+Octal 017 = 15
+Binary 2#1010 = 10
+Base 36 36#z  = 35
+Error: '09' is treated as octal
+Next month: 10
