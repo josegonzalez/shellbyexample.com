@@ -1,0 +1,4 @@
+Random fruit: date
+Random color: red
+Random direction: south
+Random quote: Make it work, make it right, make it fast.

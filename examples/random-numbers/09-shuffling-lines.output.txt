@@ -1,0 +1,15 @@
+Decorated:
+0.454808	Alice
+0.301413	Bob
+0.345429	Carol
+0.523461	Dave
+0.53132	Eve
+Shuffled:
+Bob
+Carol
+Alice
+Dave
+Eve
+Two winners:
+Bob
+Carol

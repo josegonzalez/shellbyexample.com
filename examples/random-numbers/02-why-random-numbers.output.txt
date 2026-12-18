@@ -1,0 +1,10 @@
+Coin flip: heads
+Retrying in 0.2 seconds...
+Retried
+Report name: /tmp/report-32539.txt
+Sample scores:
+  Ana: 99
+  Ben: 73
+  Cy: 86
+  Dee: 77
+  Eli: 68
