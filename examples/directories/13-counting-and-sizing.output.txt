@@ -1,0 +1,8 @@
+Files (find): 4
+Entries (ls): 2
+Per directory:
+68K	/tmp/uploads
+8.0K	/tmp/uploads/docs
+60K	/tmp/uploads/images
+Total:
+68K	/tmp/uploads

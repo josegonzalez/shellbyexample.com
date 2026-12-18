@@ -1,0 +1,19 @@
+Destination did not exist:
+/tmp/site-copy
+/tmp/site-copy/index.html
+Destination already existed:
+/tmp/site-copy
+/tmp/site-copy/index.html
+/tmp/site-copy/site
+/tmp/site-copy/site/index.html
+Renamed:
+/tmp/site-old
+Moved into an existing directory:
+/tmp/archive
+/tmp/archive/site-old
+/tmp/archive/site-old/index.html
+/tmp/archive/site-old/site
+/tmp/archive/site-old/site/index.html
+Backup made with cp -a:
+/tmp/site-backup
+/tmp/site-backup/index.html

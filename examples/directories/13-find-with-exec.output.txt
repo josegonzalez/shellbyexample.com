@@ -1,3 +1,0 @@
-Find files and list them:
-/tmp/findtest/file2.txt
-/tmp/findtest/file1.txt

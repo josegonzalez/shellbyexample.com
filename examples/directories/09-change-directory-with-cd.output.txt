@@ -1,2 +1,0 @@
-Changed to: /tmp/testdir
-Back to: /tmp

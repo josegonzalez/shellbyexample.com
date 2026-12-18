@@ -1,0 +1,7 @@
+mkdir failed: /tmp/project/src does not exist yet
+Created with -p:
+/tmp/project/src/lib
+mkdir failed: /tmp/project already exists
+mkdir -p succeeded: nothing to do
+Private directory:
+drwx------ 2 root root 40 Jan  1  2025 /tmp/private

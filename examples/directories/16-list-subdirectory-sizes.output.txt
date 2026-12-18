@@ -1,2 +1,0 @@
-Subdirectory sizes:
-0	/tmp/findtest

@@ -1,0 +1,4 @@
+Created /tmp/mydir
+/tmp/mydir
+Removed /tmp/mydir
+Contents of /tmp: []

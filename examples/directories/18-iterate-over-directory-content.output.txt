@@ -1,3 +1,0 @@
-Loop over files:
-  Found: file1.txt
-  Found: file2.txt

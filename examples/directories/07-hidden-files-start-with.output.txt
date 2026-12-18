@@ -1,4 +1,0 @@
-Including hidden files:
-.
-..
-.hidden

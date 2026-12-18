@@ -1,0 +1,15 @@
+All .log files:
+/tmp/logs/app.log
+/tmp/logs/archive/2024/dec.log
+/tmp/logs/archive/jan.log
+Top level only (-maxdepth 1):
+/tmp/logs/app.log
+Two levels (-maxdepth 2):
+/tmp/logs/app.log
+/tmp/logs/archive/jan.log
+Modified within the last day:
+/tmp/logs/app.log
+/tmp/logs/archive/2024/dec.log
+/tmp/logs/archive/jan.log
+Older than a week:
+  (none yet)

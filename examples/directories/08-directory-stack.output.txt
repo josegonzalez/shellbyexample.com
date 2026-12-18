@@ -1,0 +1,7 @@
+Now in: /tmp/stack/second
+Stack:
+ 0  /tmp/stack/second
+ 1  /tmp/stack/first
+ 2  /tmp
+After popd: /tmp/stack/first
+After second popd: /tmp

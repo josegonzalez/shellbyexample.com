@@ -1,0 +1,29 @@
+Plain ls:
+notes.txt
+run.sh
+subdir
+One per line:
+notes.txt
+run.sh
+subdir
+Directories marked with -p:
+notes.txt
+run.sh
+subdir/
+Everything with -a:
+.
+..
+.config
+notes.txt
+run.sh
+subdir
+Almost everything with -A:
+.config
+notes.txt
+run.sh
+subdir
+Long format with -l:
+total 0
+-rw-r--r-- 1 root root  0 Jan  1  2025 notes.txt
+-rw-r--r-- 1 root root  0 Jan  1  2025 run.sh
+drwxr-xr-x 2 root root 40 Jan  1  2025 subdir

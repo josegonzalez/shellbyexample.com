@@ -1,2 +1,0 @@
-Home directory: /root
-Tilde expansion: ~

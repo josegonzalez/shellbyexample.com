@@ -1,0 +1,14 @@
+Workspace layout:
+/tmp/report:
+input
+logs
+output
+
+/tmp/report/input:
+data.csv
+
+/tmp/report/logs:
+run.log
+
+/tmp/report/output:
+summary.txt

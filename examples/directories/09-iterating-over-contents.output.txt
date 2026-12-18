@@ -1,0 +1,14 @@
+Everything in /tmp/photos:
+  2024
+  beach.jpg
+  city.jpg
+Only directories:
+  2024
+Empty directory, no guard:
+  /tmp/empty/*
+Empty directory, with guard:
+  (nothing printed)
+Unquoted:
+  ls failed: the name was split in two
+Quoted:
+/tmp/photos/summer trip.jpg
