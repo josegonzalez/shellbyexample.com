@@ -26,3 +26,4 @@ demo -v
 echo ""
 echo "With -h (not in optstring):"
 demo -h
+echo "demo returned: $?"

@@ -26,3 +26,4 @@ demo -v
 
 echo "With invalid -x (stderr suppressed for demo):"
 demo -x 2>/dev/null
+echo "demo returned: $?"

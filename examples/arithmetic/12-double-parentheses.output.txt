@@ -1,0 +1,8 @@
+After += 5: 5
+After *= 2: 10
+After ++: 11
+After --: 10
+n++ returns 5, then n is 6
+++n returns 6, then n is 6
+2 ** 10 = 1024
+Area: 96, perimeter: 40

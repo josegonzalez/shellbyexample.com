@@ -1,1 +1,0 @@
-After increment: count = 1

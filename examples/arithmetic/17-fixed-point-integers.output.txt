@@ -1,0 +1,3 @@
+Subtotal (cents): 5997
+Tax (cents):      480
+Total: $64.77

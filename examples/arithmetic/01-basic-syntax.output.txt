@@ -1,0 +1,6 @@
+Addition:       5 + 3 = 8
+Subtraction:   10 - 4 = 6
+Multiplication: 6 * 7 = 42
+Division:      20 / 4 = 5
+Remainder:     17 % 5 = 2
+Stored in a variable: 4

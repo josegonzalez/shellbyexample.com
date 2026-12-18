@@ -1,0 +1,7 @@
+After count + 1: 1
+score += 5: 15
+score -= 3: 12
+score *= 2: 24
+Final score: 24
+Retries left: 2
+Total size: 480 KB

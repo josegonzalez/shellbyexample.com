@@ -1,0 +1,10 @@
+1 && 1 = 1
+1 && 0 = 0
+0 || 1 = 1
+!0     = 1
+!5     = 0
+Choice 0 valid (1-10): 0
+Choice 4 valid (1-10): 1
+Choice 11 valid (1-10): 0
+Temperature -5 is extreme: 1
+Still waiting: 1

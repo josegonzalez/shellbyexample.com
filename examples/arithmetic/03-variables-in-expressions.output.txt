@@ -1,0 +1,5 @@
+Bare names:  30
+With $:      30
+Unset variable counts as 0: 5
+Balance after deposit: -5
+Negated: 20

@@ -1,0 +1,8 @@
+Read + write: 6
+Has read:    4
+Has execute: 0
+Toggle execute: 7
+Remove write:   4
+5 << 1 = 10
+5 << 3 = 40
+40 >> 2 = 10

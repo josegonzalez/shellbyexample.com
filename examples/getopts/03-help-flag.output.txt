@@ -3,3 +3,4 @@ Running with verbose=true
 
 With -h (not in optstring):
 Unknown option
+demo returned: 1
